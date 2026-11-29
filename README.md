@@ -2,7 +2,9 @@
 
 Code for Examples 4.2 and 4.3 of the manuscript "Lebesgue Integral-based Shape
 Vector Descriptors with Applications to GPS-Denied UAV Localization"
-(submitted to Pattern Recognition).
+(preprint, PDF: [`paper/Feature1_Lebesgue_shape_vector_descriptors_preprint.pdf`](paper/Feature1_Lebesgue_shape_vector_descriptors_preprint.pdf)).
+The companion paper on the regularity of W (Lipschitz stability, Poincaré inequalities) and its
+code are at <https://github.com/dungta84/Feature_3_Lebesgue_descriptor_Lipschitz_Poincare>.
 
 At a polygon vertex x* the shape vector W(x*) holds the building area in each
 cell of a disk of radius R around x*, split into n rings and 2^k sectors
@@ -98,6 +100,6 @@ Image scale: 2.445496 px/m.
 
 ## Contact and license
 
-Prof. Phan Thanh An (thanhan@hcmut.edu.vn) and Tran Anh Dung
+Prof. Phan Thanh An (thanhan@hcmut.edu.vn) and Anh-Dũng Tran
 (trananhdung@iuh.edu.vn or tadung.sdh231@hcmut.edu.vn), Institute of Mathematical and Computational
 Sciences (IMACS). The code is released under the MIT License (`LICENSE`).
