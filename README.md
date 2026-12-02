@@ -2,7 +2,8 @@
 
 Code for Examples 4.2 and 4.3 of the manuscript "Lebesgue Integral-based Shape
 Vector Descriptors with Applications to GPS-Denied UAV Localization"
-(preprint, PDF: [`paper/Feature1_Lebesgue_shape_vector_descriptors_preprint.pdf`](paper/Feature1_Lebesgue_shape_vector_descriptors_preprint.pdf)).
+(arXiv:2612.00006, <https://arxiv.org/abs/2612.00006>; PDF also in
+[`paper/Feature1_Lebesgue_shape_vector_descriptors_preprint.pdf`](paper/Feature1_Lebesgue_shape_vector_descriptors_preprint.pdf)).
 The companion paper on the regularity of W (Lipschitz stability, Poincaré inequalities) and its
 code are at <https://github.com/dungta84/Feature_3_Lebesgue_descriptor_Lipschitz_Poincare>.
 
